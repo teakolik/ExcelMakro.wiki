@@ -1,3 +1,6 @@
+### Script Adı
+Stun_Karsilastir.vb
+
 ### Nedir Bu Script?
 
 Basit bir Excel makrosudur. A ve B sütunlarını karşılaştırıp, C sütununa farklı olan değerleri otomatik olarak yazar.
