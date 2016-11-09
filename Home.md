@@ -1,1 +1,3 @@
-Welcome to the ExcelMakro wiki!
+Kafama göre Excel makroları yazdım. Artık kullanırsınız kullanmazsınız? Size kalmış...
+
+@TEAkolik www.teakolik.com
